@@ -1,5 +1,11 @@
 # ResearchSkills
 
+> **Archived.** This repository moved into
+> [Ravel](https://github.com/Linkuistics/Ravel), in
+> [`packs/research/`](https://github.com/Linkuistics/Ravel/tree/main/packs/research). Make each
+> change there. This repository is read-only. It keeps the history from
+> before the move.
+
 ResearchSkills is the research pack of
 [Grove](https://github.com/Linkuistics/grove). It ships Grove's research
 session kinds as agent skills. Grove's core supplies the spine that each kind
