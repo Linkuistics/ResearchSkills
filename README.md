@@ -2,7 +2,7 @@
 
 > **Archived.** This repository moved into
 > [Ravel](https://github.com/Linkuistics/Ravel), in
-> [`packs/research/`](https://github.com/Linkuistics/Ravel/tree/main/packs/research). Make each
+> [`skills/research/`](https://github.com/Linkuistics/Ravel/tree/main/skills/research). Make each
 > change there. This repository is read-only. It keeps the history from
 > before the move.
 
